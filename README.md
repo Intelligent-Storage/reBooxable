@@ -45,7 +45,7 @@ to the tablet (BooxDrop, USB or email), open it from **Storage** and tap
 If Android Studio suggests upgrading the Android Gradle Plugin or Kotlin, you can
 say no. The project is pinned to versions that are known to work together.
 
-## 3. First run
+## 2. Set it as default
 
 1. Open **reBooxable**. It asks for **All files access**. Tap **Allow access** and
    turn on the switch for reBooxable, then press Back.
@@ -56,8 +56,6 @@ say no. The project is pinned to versions that are known to work together.
    **Home app** or **Default launcher** (on BOOX it is usually under
    **Apps > Default apps**), then pick **reBooxable**. You can also press Home
    and choose reBooxable with **Always**.
-3. Make sure BOOX doesn't freeze it: **Settings > Apps > Freeze settings**, and
-   check that reBooxable isn't on the freeze list.
 
 To switch back to the BOOX home screen later, either change the Home app setting
 again, or open **☰ > All apps** and tap the BOOX entry under **Home screens**.

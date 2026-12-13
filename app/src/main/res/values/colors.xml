@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Behind the icon picture; matches its dark background. -->
+    <color name="icon_background">#FF2B2B24</color>
+</resources>
